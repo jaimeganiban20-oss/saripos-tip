@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support SariPOS AI</title>
+<meta name="description" content="SariPOS AI is a free, offline point-of-sale app for sari-sari stores. A small optional tip helps keep it free.">
+<meta name="theme-color" content="#0E7A5F">
+<style>
+  :root { --brand:#0E7A5F; --brand-soft:#BFEBDB; --ink:#1B1C1A; --muted:#5d625a; --bg:#F8F6F1; --card:#fff; --gold:#F4B400; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#E3E3DE; --muted:#aab3ad; --bg:#121413; --card:#1E201F; --brand-soft:#0A5A46; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  header { background:var(--brand); color:#fff; padding:28px 20px 56px; text-align:center; }
+  header .logo { display:inline-flex; align-items:center; gap:10px; font-weight:800; font-size:20px; letter-spacing:.2px; }
+  header .logo span { background:var(--gold); color:#1b1c1a; border-radius:8px; padding:2px 8px; font-size:13px; }
+  header h1 { margin:18px 0 6px; font-size:26px; line-height:1.25; }
+  header p { margin:0 auto; max-width:440px; opacity:.92; }
+  main { max-width:520px; margin:-36px auto 0; padding:0 16px 40px; }
+  .card { background:var(--card); border-radius:22px; padding:20px; box-shadow:0 6px 24px rgba(0,0,0,.08); margin-bottom:14px; }
+  .qr { text-align:center; }
+  .qr img { width:100%; max-width:320px; height:auto; border-radius:16px; display:block; margin:0 auto; background:#fff; }
+  .amount { font-size:15px; color:var(--muted); margin-top:10px; }
+  .btn { display:inline-block; margin-top:14px; background:var(--brand); color:#fff; text-decoration:none; font-weight:700; padding:13px 22px; border-radius:14px; }
+  h2 { font-size:18px; margin:0 0 10px; }
+  ul, ol { margin:0; padding-left:20px; }
+  li { margin:6px 0; }
+  .why li::marker { color:var(--brand); }
+  .note { background:var(--brand-soft); border-radius:16px; padding:14px 16px; font-weight:600; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:10px 16px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SariPOS AI <span>FREE</span></div>
+  <h1>Help keep SariPOS AI free</h1>
+  <p>If the app helps your tindahan, a small tip helps me keep building it.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Why I'm asking</h2>
+    <ul class="why">
+      <li><b>No ads, no subscription.</b> Every feature (POS, barcode scanning, utang, reports) is free.</li>
+      <li><b>Your data stays on your phone.</b> There are no servers to pay for, and no one sells your data.</li>
+      <li><b>Made by one independent developer</b> in Isabela, Philippines, in my spare time.</li>
+      <li>Tips pay for <b>test phones and time</b> to fix bugs and add what store owners ask for.</li>
+    </ul>
+  </section>
+
+  <section class="card qr">
+    <h2>Scan to send a tip</h2>
+    <img src="qr.jpg" alt="GCash / InstaPay QR code for tipping the SariPOS AI developer" width="860" height="1110">
+    <div class="amount">Suggested tip: <b>₱100</b>. Works with GCash or any InstaPay bank app.</div>
+    <a class="btn" href="qr.jpg" download="SariPOS-AI-tip-QR.jpg">Save QR image</a>
+  </section>
+
+  <section class="card">
+    <h2>How to send from the same phone</h2>
+    <ol>
+      <li>Tap <b>Save QR image</b> above, or take a screenshot.</li>
+      <li>Open <b>GCash</b> and tap <b>Scan QR</b>, then <b>Upload QR</b>, and pick the saved image.</li>
+      <li>Confirm and send.</li>
+    </ol>
+  </section>
+
+  <div class="note">After sending, go back to SariPOS AI and tap “I already sent a tip”. The reminder won't show again.</div>
+  <p style="text-align:center;color:var(--muted)">Tipping is optional. The app works the same either way. Salamat po! 💚</p>
+</main>
+
+<footer>SariPOS AI: offline POS for sari-sari stores</footer>
+</body>
+</html>
